@@ -1,0 +1,17 @@
+{
+  "equipo": "Equipo_2_Danna_Luis_Logistica",
+  "seed": 42,
+  "train_size": 0.7,
+  "val_size": 0.15,
+  "test_size": 0.15,
+  "labeled_fraction": 0.3,
+  "unlabeled_fraction": 0.7,
+  "max_data_mb": 300,
+  "versiones": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.0",
+    "scikit-learn": "1.6.1"
+  }
+}

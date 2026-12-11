@@ -1,0 +1,15 @@
+﻿columna,motivo
+Late_delivery_risk,Variable objetivo; no se utiliza como entrada
+Delivery Status,Revela el resultado de la entrega
+Days for shipping (real),Duración real conocida después del envío
+shipping date (DateOrders),Fecha efectiva de despacho; posterior al momento de predicción
+Order Status,Estado registrado sin historial que pruebe su disponibilidad antes del despacho
+Customer Email,Identificador personal y columna constante
+Customer Password,Dato sensible y columna constante
+Customer Fname,Identificador personal
+Customer Lname,Identificador personal
+Customer Street,Dirección personal detallada
+Product Description,Columna completamente vacía
+Product Status,Columna constante
+Product Image,Enlace de imagen fuera del alcance tabular
+Order Zipcode,86.24% de valores faltantes

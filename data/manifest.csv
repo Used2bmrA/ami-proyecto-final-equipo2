@@ -1,0 +1,6 @@
+﻿ruta,modalidad,split,filas,fuente_open_data,licencia,ground_truth,tamano_kb
+data/ordenes_40000.csv,tabular,subconjunto_40000,40000,DataCo Smart Supply Chain v5 (Mendeley Data),CC BY 4.0,Late_delivery_risk: 1 = entrega tardía; 0 = no marcada como tardía (incluye canceladas),4803.4
+data/splits/train_70.csv,tabular,train_70,28000,DataCo Smart Supply Chain v5 (Mendeley Data),CC BY 4.0,Late_delivery_risk: 1 = entrega tardía; 0 = no marcada como tardía (incluye canceladas),3362.9
+data/splits/val_15.csv,tabular,val_15,6000,DataCo Smart Supply Chain v5 (Mendeley Data),CC BY 4.0,Late_delivery_risk: 1 = entrega tardía; 0 = no marcada como tardía (incluye canceladas),720.1
+data/splits/test_15.csv,tabular,test_15,6000,DataCo Smart Supply Chain v5 (Mendeley Data),CC BY 4.0,Late_delivery_risk: 1 = entrega tardía; 0 = no marcada como tardía (incluye canceladas),720.9
+data/splits/mascara_30_70.csv,tabular,train_70_mascara_30_70,28000,DataCo Smart Supply Chain v5 (Mendeley Data),CC BY 4.0,y_semi: 1/0 = etiqueta visible (30 %); -1 = etiqueta oculta (70 %),389.9
