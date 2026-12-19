@@ -1,0 +1,4 @@
+Order Id,tipo_caso,retraso_real,probabilidad_retraso,alerta_final,Type,Shipping Mode,Days for shipment (scheduled),Order Region,Order Country,numero_lineas,unidades_totales,hora
+61073,Probabilidad alta,0,0.8875244154001671,1,TRANSFER,Same Day,0,Caribbean,Cuba,3,8,12
+50543,Probabilidad intermedia,0,0.3828018014608293,1,DEBIT,Standard Class,4,Eastern Europe,Rusia,2,4,19
+67288,Cerca del umbral,0,0.2306353043228373,1,TRANSFER,Standard Class,4,Southern Europe,Portugal,2,2,5

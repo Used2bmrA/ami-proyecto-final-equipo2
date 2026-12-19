@@ -1,0 +1,8 @@
+{
+  "modelo": "models/pipelines/xgboost_calibrado.pkl",
+  "metodo_calibracion": "Platt",
+  "umbral": 0.23,
+  "costo_fn": 8.0,
+  "costo_fp": 1.5,
+  "seleccionado_con": "validacion"
+}

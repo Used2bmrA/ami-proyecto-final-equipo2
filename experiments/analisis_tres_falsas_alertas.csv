@@ -1,0 +1,4 @@
+Order Id,tipo_caso,retraso_real,Shipping Mode,prob_XGBoost,prob_XGBoost_Plattt,alerta_050,alerta_023
+61073,Probabilidad alta,0,Same Day,0.8107792,0.8875244154001671,True,True
+50543,Probabilidad intermedia,0,Standard Class,0.418538,0.3828018014608293,False,True
+67288,Cerca del umbral,0,Standard Class,0.306411,0.23063530432283733,False,True

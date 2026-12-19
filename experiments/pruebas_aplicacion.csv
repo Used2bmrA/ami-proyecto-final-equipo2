@@ -1,0 +1,6 @@
+﻿Order Id,prueba,modo_envio,hora,probabilidad,umbral,alerta,retraso_real,variable_principal_SHAP
+76538,Orden original,Same Day,6,0.0812,0.23,False,0,Shipping Mode_Same Day
+76538,Misma orden a las 14:00,Same Day,14,0.9213,0.23,True,0,hora
+1147,Orden original (umbral 0.23),Standard Class,17,0.3726,0.23,True,0,Shipping Mode_Standard Class
+1147,Umbral subido a 0.50,Standard Class,17,0.3726,0.5,False,0,Shipping Mode_Standard Class
+51763,Orden original,Same Day,14,0.8834,0.23,True,0,hora
